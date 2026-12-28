@@ -2,6 +2,7 @@
 
 Bachelor thesis, *A game approach for privacy-preserving EV smart charging*, CMAP, École Polytechnique,
 January to March 2024. Supervised by P. Capetillo.
+The project dates from 2024. The code was cleaned up and reorganised in 2026.
 
 If every electric car charges on arrival, the evening peak grows and fossil plants start. A central
 operator could avoid this, but it would need the arrival time, departure time and energy need of every
